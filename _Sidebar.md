@@ -2,12 +2,11 @@
 
 ## 🔧 General
 - [🏠 Home](Home)
-- [📖 Overview](Home#overview)
 - [📂 Repository Structure](Home#repository-structure)
 - [🚀 Getting Started](Home#getting-started)
-- [🛠 Contribution Guidelines](CONTRIBUTING)
-- [🔄 CI/CD & Testing](Home#ci-cd--testing)
-- [📌 Versioning & Release Process](Home#versioning--release-process)
+- [🛠 Contribution Guidelines](../blob/main/CONTRIBUTING.md)
+- [🔄 CI/CD & Testing](https://github.com/Masked-Kunsiquat/ansible-prime/wiki#-cicd--testing)
+- [📌 Versioning & Release Process](https://github.com/Masked-Kunsiquat/ansible-prime/wiki#-versioning--release-process)
 - [📜 License](https://github.com/Masked-Kunsiquat/ansible-prime/wiki#-license)
 - [🔥 Open an Issue](https://github.com/Masked-Kunsiquat/ansible-prime/issues/new/choose)
 
