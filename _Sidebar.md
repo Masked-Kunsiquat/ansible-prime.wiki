@@ -8,7 +8,7 @@
 - [🛠 Contribution Guidelines](CONTRIBUTING)
 - [🔄 CI/CD & Testing](Home#ci-cd--testing)
 - [📌 Versioning & Release Process](Home#versioning--release-process)
-- [📜 License](Home#license)
+- [📜 License](https://github.com/Masked-Kunsiquat/ansible-prime/wiki#-license)
 - [🔥 Open an Issue](https://github.com/Masked-Kunsiquat/ansible-prime/issues/new/choose)
 
 ## 📦 Applications
