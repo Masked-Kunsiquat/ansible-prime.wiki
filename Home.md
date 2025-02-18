@@ -51,9 +51,10 @@ To submit a Pull Request (PR):
 
 1. Fork the repository.
 2. Create a new feature branch:
-  ```sh
-  git checkout -b feature/my-new-feature
-  ```
+
+    ```sh
+    git checkout -b feature/my-new-feature
+    ```
 
 3. Follow [commit message guidelines](https://github.com/Masked-Kunsiquat/ansible-prime/blob/main/CONTRIBUTING.md#pull-request-guidelines).
 4. Submit a **well-documented PR**.
