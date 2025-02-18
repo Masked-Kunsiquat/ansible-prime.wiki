@@ -74,7 +74,7 @@ To submit a Pull Request (PR):
 - Run `npx semantic-release` to generate a new release.
 
 ## 📜 License
-This project is licensed under the **MIT License**.
+This project is licensed under the [**MIT License**](../blob/main/LICENSE.md).
 
 ## 🔥 Need Help? Join the discussions!
 ## 👉 [Open an Issue](https://github.com/Masked-Kunsiquat/ansible-prime/issues/new/choose) if you have questions or suggestions.
